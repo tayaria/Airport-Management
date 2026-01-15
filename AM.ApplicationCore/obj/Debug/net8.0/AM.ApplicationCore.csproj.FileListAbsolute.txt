@@ -1,0 +1,56 @@
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.deps.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.runtimeconfig.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.AssemblyReference.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfoInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfo.cs
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.CoreCompileInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\refint\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.genruntimeconfig.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\AirportManagement\AM.ApplicationCore\obj\Debug\net8.0\ref\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.deps.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.runtimeconfig.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.AssemblyReference.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfoInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfo.cs
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.CoreCompileInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\refint\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.genruntimeconfig.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS5 - 4arctic9\AM.ApplicationCore\obj\Debug\net8.0\ref\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.deps.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.runtimeconfig.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.AssemblyReference.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfoInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfo.cs
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.CoreCompileInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\refint\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.genruntimeconfig.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last Update\Cours Séance 6\Exercice\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\ref\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.deps.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.runtimeconfig.json
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\bin\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.AssemblyReference.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfoInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.AssemblyInfo.cs
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.csproj.CoreCompileInputs.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\refint\AM.ApplicationCore.dll
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.pdb
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\AM.ApplicationCore.genruntimeconfig.cache
+D:\Ecole\Ecole\Work\Cours .Net\.Net6\Last\Cours Séance 5\Exercice\AirportManagement_correctionS7\AirportManagement_correctionS7\AM.ApplicationCore\obj\Debug\net8.0\ref\AM.ApplicationCore.dll
